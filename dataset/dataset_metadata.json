@@ -1,0 +1,16 @@
+{
+  "dataset_name": "ReviewLens Sentiment Dataset (Amazon Polarity subset)",
+  "source_type": "Local Archive Extraction",
+  "source_archive": "archive-amazon reviews.zip",
+  "benchmark_citation": "Xiang Zhang, Junbo Zhao, Yann LeCun (2015). Character-level Convolutional Networks for Text Classification (NeurIPS 2015).",
+  "raw_rows_extracted": 90000,
+  "raw_polarity_counts": {
+    "1 (Negative)": 43725,
+    "2 (Positive)": 46275
+  },
+  "batch_sample_rows": 100,
+  "output_csv": "dataset/reviewlens_reviews.csv",
+  "labelling_method": "The Amazon Review Polarity benchmark (Zhang, Zhao & LeCun, 2015) encodes raw class labels as numeric polarity codes: '1' (Negative) and '2' (Positive). These binary labels were originally constructed by the dataset authors from customer star ratings (1-star and 2-star reviews mapped to Negative; 4-star and 5-star reviews mapped to Positive; 3-star neutral reviews omitted).",
+  "labelling_assumptions": "Important Limitations & Assumptions: Star ratings are treated as proxy sentiment labels, not ground-truth linguistic sentiment. Reviews with 4 stars can still contain mixed complaints (e.g., great product quality but slow shipping), 1-2 star reviews may criticize logistics rather than the product, sarcasm can invert surface wording, and neutral 3-star reviews are excluded from this binary classification formulation.",
+  "license_and_usage": "Public academic/research benchmark dataset derived from SNAP Amazon product reviews; intended for non-commercial educational and ML research use."
+}
